@@ -1,0 +1,13 @@
+Function CalculateBill(messages)
+    base = 5
+    If messages <= 100 Then
+        extra = 0
+    Else If messages <= 300 Then
+        extra = (messages - 100) * 0.03
+    Else
+        extra = (200 * 0.03) + ((messages - 300) * 0.02)
+    End If
+         subtotal = base + extra
+          total = subtotal * 1.14
+     Return subtotal, total
+End Function
